@@ -1,5 +1,14 @@
 {
-  "cliVersion": "2.18.1",
-  "generatorName": "fernapi/fern-php-sdk",
-  "generatorVersion": "1.24.1"
+    "cliVersion": "3.93.1",
+    "generatorName": "fernapi/fern-typescript-node-sdk",
+    "generatorVersion": "3.52.6",
+    "generatorConfig": {
+        "enableInlineTypes": true,
+        "namespaceExport": "Deepgram",
+        "allowCustomFetcher": true,
+        "skipResponseValidation": true,
+        "includeApiReference": true,
+        "shouldGenerateWebsocketClients": true
+    },
+    "sdkVersion": "4.11.4"
 }
